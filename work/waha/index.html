@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WAHA working prototype</title>
+<meta name="claude:search" content="A working prototype of WAHA, a GCC experiences and lifestyle platform. Book a Dubai weekend in Arabic with an AI concierge, then watch suppliers, operations, the double-entry ledger and the executive dashboard react. Includes fault injection, a live concurrency race and an engineering proof page listing what is working and what is simulated.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const h=c.closest('table').tHead;c.dataset.l=h?.rows[0]?.cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#customer"><span class="ar">واحة</span><span>WAHA</span><small>Working prototype · portfolio demo · client confidential</small></a>
+  <nav id="nav" class="scroll"></nav>
+  <div class="clockbox"><span class="lbl">Platform clock, Dubai</span><b id="clock">Thu 17 Dec, 12:00</b>
+    <span class="adv"><button data-adv="1">+1 h</button><button data-adv="6">+6 h</button><button data-adv="96">+4 days</button></span>
+    <button id="lang" class="langbtn">English</button></div>
+</header>
+<main id="main">
+  <div id="boot"><div class="boot-in"><div class="mark"><span class="ar">واحة</span>WAHA</div>
+    <p>Building four weeks of synthetic history through the real booking engine: customers, holds, payments, supplier replies, cancellations, settlements and payouts.</p>
+    <div class="track"><i id="boot-bar"></i></div><span id="boot-p">0%</span></div></div>
+</main>
+<div id="toasts" aria-live="polite"></div>
+<footer class="foot">WAHA is a proposal prototype by TheCyberCamel. All suppliers, customers and bookings are fictional. Payments, SMS and WhatsApp are simulated: no money moves and no message is sent. Photography: project library, demo use only.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
