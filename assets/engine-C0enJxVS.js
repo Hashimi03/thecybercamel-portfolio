@@ -1,4 +1,4 @@
-import{M as bi}from"./index-K3SD-Sfg.js";/**
+import{M as bi}from"./index-CLlUWd0A.js";/**
  * @license
  * Copyright 2010-2024 Three.js Authors
  * SPDX-License-Identifier: MIT
