@@ -1,7 +1,5 @@
-# TheCyberCamel · Selected work 2026
+# TheCyberCamel · Selected work
 
-Built static files for the TheCyberCamel portfolio, served with GitHub Pages.
-Source lives with the TheCyberCamel project files (Vite + React, three.js, GSAP, Lenis, React Bits).
+Built static files for the TheCyberCamel portfolio, served with GitHub Pages. Source lives with the TheCyberCamel project files.
 
-- `work/waha/` is a renamed pitch prototype. All suppliers, customers and bookings in it are fictional; payments and messages are simulated.
-- `work/dibs/` is Dibs, a fictional home bakery in Mirdif used as a concept showcase. Prices, stock and Instagram posts are illustrative; photography is from Unsplash.
+- `work/waha/` is a renamed pitch prototype; the brief is confidential. Payments and messages in it run in simulation.

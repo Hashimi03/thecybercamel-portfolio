@@ -3203,7 +3203,7 @@
         <label>${esc(L.name)}<input id="r-name" autocomplete="off" value="${c.lang === "ar" ? "\u0646\u0648\u0631\u0629 \u0627\u0644\u0645\u0646\u0635\u0648\u0631\u064A" : "Noura Al Mansoori"}"></label>
         <label>${esc(L.mobile)}<input id="r-phone" inputmode="tel" dir="ltr" value="+971 50 000 ${String(1000 + Math.floor(Math.random() * 8999))}"></label>
         <button class="btn primary">${esc(L.send)}</button>
-        <p class="fine">${c.lang === "ar" ? "\u0628\u064A\u0627\u0646\u0627\u062A \u062A\u062C\u0631\u064A\u0628\u064A\u0629. \u0644\u0627 \u062A\u064F\u0631\u0633\u0644 \u0623\u064A \u0631\u0633\u0627\u0644\u0629 \u062D\u0642\u064A\u0642\u064A\u0629." : "Demo data. No real message is sent."}</p>
+        <p class="fine">${c.lang === "ar" ? "\u0628\u064A\u0627\u0646\u0627\u062A \u0646\u0645\u0648\u0630\u062C\u064A\u0629. \u0644\u0627 \u062A\u064F\u0631\u0633\u0644 \u0623\u064A \u0631\u0633\u0627\u0644\u0629 \u062D\u0642\u064A\u0642\u064A\u0629." : "Sample data. No real message is sent."}</p>
       </form>`;
       $("#reg").onsubmit = async (ev) => {
         ev.preventDefault();

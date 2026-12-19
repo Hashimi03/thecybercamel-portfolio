@@ -1,13 +1,13 @@
 {
   "name": "Bukhar · steam wash in your bay",
   "short_name": "Bukhar",
-  "description": "Concept app by TheCyberCamel: book a steam car wash in your tower's basement bay.",
+  "description": "Book a steam car wash in your tower basement bay.",
   "start_url": "./?source=pwa",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#ECEAE4",
-  "theme_color": "#121615",
+  "background_color": "#E8ECEB",
+  "theme_color": "#0E1A1C",
   "lang": "en",
   "dir": "auto",
   "icons": [
